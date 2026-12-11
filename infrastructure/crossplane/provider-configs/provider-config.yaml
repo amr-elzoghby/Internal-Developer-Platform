@@ -1,8 +1,0 @@
-# Modern cluster-scoped configuration for namespaced v2 managed resources.
-apiVersion: aws.m.upbound.io/v1beta1
-kind: ClusterProviderConfig
-metadata:
-  name: default
-spec:
-  credentials:
-    source: IRSA

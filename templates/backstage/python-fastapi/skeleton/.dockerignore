@@ -1,8 +1,0 @@
-**
-!Dockerfile
-!package.json
-!package-lock.json
-!src/
-!src/**
-!requirements.txt
-!main.py
